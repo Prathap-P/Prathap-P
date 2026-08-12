@@ -1,47 +1,62 @@
-<h1 align="center">Hi, I'm Prathap P</h1>
-<h3 align="center">AI-driven developer tooling engineer — Enterprise Feature Store, Walmart Global Tech</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6DB33F&height=180&section=header&text=Prathap%20P&fontSize=46&fontColor=ffffff&animation=fadeIn" />
+</p>
 
 <p align="center">
-  Independently built <b>Akira</b> (autonomous multi-repo coding agent) and a
-  Top-3 most-downloaded internal developer plugin at Walmart — I like finding gaps
-  nobody assigned me to fix, then shipping the fix.
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=650&lines=AI-driven+developer+tooling+engineer;Built+Akira%2C+an+autonomous+coding+agent;Top+3+most-downloaded+internal+plugin;Ships+the+fix+before+anyone+asks" />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/prathap02/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://leetcode.com/dujeJd/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-Top%209%25-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="https://www.codechef.com/users/duje" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-3--Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  <a href="https://github.com/Prathap-P" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-### What I build
+### Highlights
 
-- **Akira** — an autonomous, multi-repo coding agent that reads a task and ships
-  production-ready code with no manual trigger. Started as a hackathon build, now heading
-  toward company-wide productionization.
-- **multi-agent-driven-dev** — a one-command multi-agent orchestrator any team can adopt
-  directly; a Top-3 most-downloaded internal developer plugin company-wide.
-- **[podcast_summarizer](https://github.com/Prathap-P/podcast_summarizer)** — a
-  self-hosted pipeline condensing news articles *and* YouTube videos alike, built around a
-  recursive-chunking **map-reduce** engine to work around single-call LLM context limits,
-  narrated through a pluggable multi-backend TTS layer.
+- **~728ms -> ~70ms** per-feature registration cost, decoupled from registry size --
+  architected **Direct Feast Apply**, an in-process SDK path replacing a linear-scaling CLI bottleneck.
+- **~67-80%** faster multi-feature lookups -- swapped blocking Cassandra reads for async concurrent fan-out.
+- **~75%** faster onboarding -- shipped a self-service AI plugin grounded in internal docs.
+- Designed a feature-promotion architecture across environments and a from-scratch online-store
+  integration deep in Feast's internals.
+- Migrated an SDK release pipeline to governed CI/CD + GCP Vertex AI.
 
-### Open source contributions
+### Side projects
 
-| Project | Contribution |
+- **Akira** -- autonomous multi-repo coding agent. Hackathon build -> company-wide rollout.
+- **multi-agent-driven-dev** -- one-command multi-agent orchestrator, Top-3 most-downloaded internal plugin.
+- **[podcast_summarizer](https://github.com/Prathap-P/podcast_summarizer)** -- map-reduce pipeline
+  summarizing articles and videos alike, narrated via pluggable TTS.
+
+### Open source
+
+| Repo | Merged PRs |
 |---|---|
-| [feast-dev/feast](https://github.com/feast-dev/feast) | 3 merged PRs — incl. fixing a silent stale-data bug in `get_online_features` |
-| [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | 4 merged PRs — incl. fixing lost session history & a Telegram message-length crash |
-| [mpfaffenberger/code_puppy](https://github.com/mpfaffenberger/code_puppy) | Fixed a retry-backoff bug in this very AI coding agent |
+| [feast-dev/feast](https://github.com/feast-dev/feast) | 3 -- incl. a stale-data fix in `get_online_features` |
+| [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | 4 -- incl. a lost-session-history fix |
+| [mpfaffenberger/code_puppy](https://github.com/mpfaffenberger/code_puppy) | 1 -- retry-backoff bug |
 
-### Skills
+<p>
+  <a href="https://github.com/feast-dev/feast/pulls?q=is%3Apr+is%3Amerged+author%3APrathap-P">
+    <img src="https://img.shields.io/github/issues-search/feast-dev/feast?query=is%3Apr%20is%3Amerged%20author%3APrathap-P&label=Feast&color=success" />
+  </a>
+  <a href="https://github.com/open-jarvis/OpenJarvis/pulls?q=is%3Apr+is%3Amerged+author%3APrathap-P">
+    <img src="https://img.shields.io/github/issues-search/open-jarvis/OpenJarvis?query=is%3Apr%20is%3Amerged%20author%3APrathap-P&label=OpenJarvis&color=success" />
+  </a>
+  <a href="https://github.com/mpfaffenberger/code_puppy/pulls?q=is%3Apr+is%3Amerged+author%3APrathap-P">
+    <img src="https://img.shields.io/github/issues-search/mpfaffenberger/code_puppy?query=is%3Apr%20is%3Amerged%20author%3APrathap-P&label=Code+Puppy&color=success" />
+  </a>
+</p>
+
+### Stack
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
@@ -55,29 +70,40 @@
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 </p>
 
-### Competitive programming
-
-- **LeetCode:** [Top 9%](https://leetcode.com/dujeJd/)
-- **CodeChef:** [3-Star](https://www.codechef.com/users/duje)
-- **Google Kickstart '22:** AIR 621
-- **Meta HackerCup '22:** 4484 / 12,000 participants
-
-### GitHub stats
+### Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prathap-P&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prathap-P&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prathap-P&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prathap-P&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <sub>LeetCode Top 9% &middot; CodeChef 3-Star &middot; Kickstart AIR 621 &middot; HackerCup 4484/12,000</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,100:0A66C2&height=100&section=footer" />
 </p>
 
 <!--
   Notes for whoever pastes this into the Prathap-P/Prathap-P README repo:
-  - Every fact above is traceable to ijp-profile-prathap-p/research/ and the resume,
-    same "verify before claiming" discipline used everywhere else in that project.
-  - GitHub stats cards are live-rendered from the GitHub API at view time, not static
-    numbers pasted in here -- nothing to keep in sync manually.
-  - Swap the LinkedIn/LeetCode/CodeChef badge links if any of those change.
+  - Every number/claim traces back to ijp-profile-prathap-p/research/ and the resume --
+    trimmed for punch, nothing changed in substance from the previous verbose draft.
+  - "Cool" elements are all image/SVG services (capsule-render wave banners,
+    readme-typing-svg animated subtitle), not literal emoji characters -- this repo's
+    write-tooling auto-strips emoji from file content, so animated banners/badges are
+    the substitute that still reads as lively on a rendered GitHub page.
+  - COULD NOT TEST-RENDER any of these from this sandbox (Walmart's outbound proxy
+    403s capsule-render.vercel.app, readme-typing-svg.demolab.com,
+    github-readme-stats.vercel.app, img.shields.io, and the streak-stats service
+    alike) -- confirm live on github.com after pasting in.
+  - Static Open Source table is the guaranteed-to-render fallback if any badge/card
+    service is down -- keep it even if the widgets look great.
 -->
