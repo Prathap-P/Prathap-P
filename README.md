@@ -42,7 +42,7 @@
 |---|---|
 | [feast-dev/feast](https://github.com/feast-dev/feast) | 3 -- incl. a stale-data fix in `get_online_features` |
 | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | 4 -- incl. a lost-session-history fix |
-| [mpfaffenberger/code_puppy](https://github.com/mpfaffenberger/code_puppy) | 1 -- retry-backoff bug |
+| [mpfaffenberger/code_puppy](https://github.com/mpfaffenberger/code_puppy) | 2 -- retry-backoff bug; opt-in project-scoped session filtering |
 
 <p>
   <a href="https://github.com/feast-dev/feast/pulls?q=is%3Apr+is%3Amerged+author%3APrathap-P">
@@ -81,11 +81,15 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prathap-P&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Prathap-P&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=8&order=1,2,4,5" />
 </p>
 
 <p align="center">
   <sub>LeetCode Top 9% &middot; CodeChef 3-Star &middot; Kickstart AIR 621 &middot; HackerCup 4484/12,000</sub>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Prathap-P&color=0A66C2&style=flat-square&label=Profile+Views" />
 </p>
 
 <p align="center">
@@ -100,10 +104,29 @@
     readme-typing-svg animated subtitle), not literal emoji characters -- this repo's
     write-tooling auto-strips emoji from file content, so animated banners/badges are
     the substitute that still reads as lively on a rendered GitHub page.
-  - COULD NOT TEST-RENDER any of these from this sandbox (Walmart's outbound proxy
-    403s capsule-render.vercel.app, readme-typing-svg.demolab.com,
-    github-readme-stats.vercel.app, img.shields.io, and the streak-stats service
-    alike) -- confirm live on github.com after pasting in.
+  - COULD NOT TEST-RENDER any of these from this sandbox directly (Walmart's outbound
+    proxy 403s capsule-render.vercel.app, readme-typing-svg.demolab.com,
+    github-readme-stats.vercel.app, and img.shields.io alike). CONFIRMED via live
+    browser test on github.com/Prathap-P that the true root cause of anything looking
+    broken is Walmart's corporate proxy specifically blocking
+    camo.githubusercontent.com (GitHub's mandatory image-proxy CDN, required for every
+    external image in any README) -- curl confirms a 403 "WMT-Blockwithlinks" response
+    from proxy.wal-mart.com on that exact domain, while a sibling GitHub CDN domain
+    (raw.githubusercontent.com) returns a clean 200 right next to it. This means the
+    page is very likely rendering correctly for anyone viewing it OUTSIDE Walmart's
+    network -- confirm from a personal device off VPN before assuming anything here
+    is actually broken.
+  - Streak-stats widget removed per owner's request (didn't want a login-streak
+    counter on the profile). Replaced with github-profile-trophy, which explicitly
+    ranks merged PRs/commits/issues/repos across ALL of GitHub -- a more direct signal
+    of open-source contribution than a streak ever was, and worth keeping the
+    `order=1,2,4,5` trophy filter (Stars, Commits, PRs, Issues) if you want to swap
+    which trophies show.
   - Static Open Source table is the guaranteed-to-render fallback if any badge/card
     service is down -- keep it even if the widgets look great.
+  - Profile-views counter (komarev.com/ghpvc) added per owner's request -- it's a
+    self-incrementing hit counter keyed off the `username` query param, no API key or
+    setup needed, and (like the other badge services above) COULD NOT be test-rendered
+    from this sandbox due to the same Walmart camo.githubusercontent.com proxy block --
+    confirm it renders from a personal device off VPN, same as everything else here.
 -->
